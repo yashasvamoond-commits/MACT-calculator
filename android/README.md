@@ -9,3 +9,5 @@ This is source code, **not a compiled APK**. It loads its embedded calculator wi
 The calculator remains a preliminary estimation aid, not a validated legal product. In particular the historical wage dataset and statutory injury coverage are incomplete. Verify all inputs and current law before use. Data are stored in the app's WebView; uninstalling the app deletes saved cases. The APK wrapper and printing/clipboard have not been device-tested.
 
 When changing the root `index.html`, copy it to `app/src/main/assets/index.html` before building.
+
+Android backup export uses the system document picker; import uses the system file picker. Clipboard uses Android's clipboard service. These integrations require testing on target devices, including picker cancellation and configuration changes.
